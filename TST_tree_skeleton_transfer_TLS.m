@@ -4,8 +4,8 @@ function TST_tree_skeleton_transfer_TLS(plot_id, cfg)
 %   TST_tree_skeleton_transfer_TLS(plot_id)
 %   TST_tree_skeleton_transfer_TLS(plot_id, cfg)
 %
-%   Author: [Your name]
-%   Date:   2025
+%   Author: Eppu Honkanen, Tuomas Yrttimaa
+%   Date:   2026
 %   Purpose: 
 %     Transfer individual tree segmentation and branch-order labeling from 
 %     pre-computed tree skeletons (typically derived from Terrestrial laser scanning, 

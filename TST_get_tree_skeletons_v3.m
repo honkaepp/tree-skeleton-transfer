@@ -28,8 +28,8 @@ function TST_get_tree_skeletons_v3(plot_ids, year, cfg)
 %   Dependencies (must be in ./dependencies/ or on MATLAB path):
 %       TreeQSM toolbox (create_input.m, filtering.m, treeqsm.m)
 %
-%   Author: [Your Name]
-%   Year:   2025
+%   Author: Eppu Honkanen, Tuomas Yrttimaa
+%   Year:   2026
 %   Reference: Suitable for studies using TreeQSM (Raumonen et al., 2013; Calders et al., 2020)
 %
 
