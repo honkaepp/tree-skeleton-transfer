@@ -136,5 +136,5 @@ TST_tree_skeleton_transfer_TLS(2033, custom_cfg);
 ---
 
 ## License & Reference
-This project is open-source. If you use this code in your scientific research, please cite the original article:
-> Honkanen, E., Yrttimaa, T., Terryn, L., Kamula, T., Erkkilä, A., Liikonen, L., Hyyppä, J., & Vastaranta, M. (2026). *Transferring instance and semantic segmentation across terrestrial laser scanning time series: towards automated forest monitoring plot measurements.*
+This project is open-source. If you use this code in your scientific research, please cite:
+> Preprint available at SSRN: http://dx.doi.org/10.2139/ssrn.5807960
